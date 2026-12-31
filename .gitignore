@@ -1,0 +1,84 @@
+# ===========================================
+# Environment Variables & Secrets (NEVER COMMIT)
+# ===========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+
+# ===========================================
+# Node.js / Frontend / Backend
+# ===========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+dist/
+dist-ssr/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# ===========================================
+# Python / AI Service
+# ===========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+eggs/
+.eggs/
+
+# ===========================================
+# Runtime Uploads, Local DB & Vector Stores
+# ===========================================
+backend/uploads/*
+!backend/uploads/.gitkeep
+ai-service/data/raw/*
+!ai-service/data/raw/.gitkeep
+ai-service/data/vectorstore/*
+!ai-service/data/vectorstore/.gitkeep
+ai-service/data/processed/*
+!ai-service/data/processed/.gitkeep
+*.sqlite
+*.sqlite3
+*.db
+
+# ===========================================
+# Logs & Temp Files
+# ===========================================
+logs/
+*.log
+tmp/
+temp/
+
+# ===========================================
+# IDE & OS Files
+# ===========================================
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
